@@ -1,5 +1,6 @@
 {
-  "name": "ts-vite",
+  "name": "chatbot-skeleton",
+  "description": "Framework-free TypeScript + Vite chatbot with a pluggable LLM backend.",
   "private": true,
   "version": "0.0.0",
   "type": "module",

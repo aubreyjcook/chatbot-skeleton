@@ -20,7 +20,7 @@ The copy creates the env file Vite loads. `.env.example` is the tracked list of 
 | `pnpm build` | `tsc -b && vite build` | Typecheck, then write the production bundle to `dist/` |
 | `pnpm preview` | `vite preview` | Serve the existing `dist/` so you can open the production build |
 
-The dev server prints http://localhost:5173. That port is set in `vite.config.ts`. When it is already in use, Vite prints the port it bound instead. The page heading reads `Hello, TS Vite` when `VITE_APP_TITLE` is `TS Vite`.
+The dev server prints http://localhost:5173. That port is set in `vite.config.ts`. When it is already in use, Vite prints the port it bound instead. The page header shows the value of `VITE_APP_TITLE` from `.env`.
 
 Edit a file under `src/` and the browser updates. Edit `.env` or `vite.config.ts` and restart `pnpm dev`. Stop the server with Ctrl+C.
 
@@ -50,7 +50,7 @@ Cursor and VS Code ship a TypeScript version that can lag behind the one in this
 Put a value that belongs on one machine in `.env.local`. Vite loads it for every mode, and it overrides the same key in `.env`. `.gitignore` ignores `.env.*` and keeps `.env.example`, so `.env.local` stays untracked.
 
 ```
-VITE_APP_TITLE=TS Vite (local)
+VITE_APP_TITLE=Chatbot (local)
 ```
 
 A `VITE_` value is compiled into the page. Keep secrets out of `VITE_` variables. Restart the dev server after saving the file.

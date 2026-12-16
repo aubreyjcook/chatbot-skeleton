@@ -58,4 +58,4 @@ After copying this repository:
 
 1. Set `name` in `package.json` to the program's package name. `private` stays `true` unless you publish it.
 2. Set `VITE_APP_TITLE` in `.env.example`. That file is the tracked source of public env vars. Copy it to `.env` (gitignored) so Vite loads the value. The `<title>` in `index.html` is `%VITE_APP_TITLE%`, so the tab title follows the variable.
-3. Replace `src/greet.ts` and the `greet(...)` call in `src/main.ts`. Those files exist so a fresh install renders a heading and proves the `@/` import.
+3. Wire in a model: keep the stub to try the UI, or set `VITE_CHAT_ENDPOINT` and add a backend in `src/chat/backend.ts`. See [Wiring in an LLM](llm.md).

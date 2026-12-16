@@ -7,6 +7,8 @@ interface ViteTypeOptions {
 
 interface ImportMetaEnv {
   readonly VITE_APP_TITLE: string
+  readonly VITE_CHAT_ENDPOINT?: string
+  readonly VITE_CHAT_MODEL?: string
 }
 
 interface ImportMeta {
